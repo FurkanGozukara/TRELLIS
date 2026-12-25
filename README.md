@@ -1,3 +1,85 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# TRELLIS Image to 3D App: Textured GLB Models on 6 GB GPUs
+
+**Turn one picture or 2 to 4 views of an object into a textured GLB mesh, a Gaussian splat and a turntable video with the SECourses TRELLIS Studio app.**
+
+<a href="https://www.patreon.com/posts/117470976"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="TRELLIS Image to 3D: 1-Click Installers With Multi-Image Input"></a>
+<a href="https://furkangozukara.com/apps/trellis-image-to-3d-1-click-installers-with-multi-image-input/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=EhU7Jil9WAk"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[TRELLIS Image to 3D: 1-Click Installers With Multi-Image Input](https://www.patreon.com/posts/117470976)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [IgorAherne/trellis-stable-projectorz](https://github.com/IgorAherne/trellis-stable-projectorz)
+
+TRELLIS is Microsoft's image to 3D model. This repository contains SECourses TRELLIS Studio, a rebuilt app for it that started from the [Stable Projectorz version](https://github.com/IgorAherne/trellis-stable-projectorz) of the project.
+
+The app reads the size of your graphics card and selects a matching preset. Members download the installer from Patreon and run one file on Windows, or follow the instruction files for RunPod, SimplePod, Massed Compute and Linux.
+
+## What you get
+
+- Textured GLB mesh, Gaussian splat PLY and MP4 turntable from the same run
+- Seven presets for cards with 6, 8, 10, 12, 16, 24 and 32 GB of VRAM
+- Automatic background removal for normal photos
+- Batch folders, saved presets, live progress and a cancel button
+- Jobs that run in their own process, so the memory is free again afterwards
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=EhU7Jil9WAk"><img src="https://img.youtube.com/vi/EhU7Jil9WAk/maxresdefault.jpg" width="100%" alt="Image to 3D Made Easy: TRELLIS Step by Step With One-Click Install and Batch Processing"></a><br><a href="https://www.youtube.com/watch?v=EhU7Jil9WAk"><b>Image to 3D Made Easy: TRELLIS Step by Step With One-Click Install and Batch Processing</b></a><br><a href="https://furkangozukara.com/videos/step-by-step-trellis-tutorial-to-generate-amazing-high-quality-3d/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [TRELLIS Image to 3D: 1-Click Installers With Multi-Image Input](https://furkangozukara.com/apps/trellis-image-to-3d-1-click-installers-with-multi-image-input/): TRELLIS V10 turns one image or 2 to 4 views of an object into a textured GLB mesh, a Gaussian splat PLY and an MP4 turntable preview, with low VRAM presets.
+- [TRELLIS Image to 3D Tutorial: Multi-Angle Input, Works on 6 GB GPUs](https://furkangozukara.com/apps/trellis-image-to-3d-tutorial-multi-angle-input-works-on-6-gb-gpus/): TRELLIS is still the leading open source AI model for high-quality 3D assets from static images; this full tutorial shows our 1-click app and examples.
+- [Image to 3D Model with Local AI: Pixal3D vs TRELLIS.2 Tested](https://furkangozukara.com/guides/image-to-3d-model-ai-local/): Turn one photo into a 3D model on your own GPU: Pixal3D vs TRELLIS.2 in ComfyUI and our Hi3DGen app, tested with times, VRAM, print fixes and texturing.
+- [Image to 3D Generation Apps](https://furkangozukara.com/topics/image-to-3d/): Generate 3D meshes from images: TRELLIS, TRELLIS 2, Hi3DGen, Hunyuan3D, TripoSR, TripoSF and SAM 3D Objects, with installers and tutorials.
+- [Blender Full Course: 3D Modeling, Materials, Rendering & Animation (14 Lectures)](https://furkangozukara.com/playlists/blender-full-course-3d-modeling-materials-rendering-animation-14/): Learn Blender from zero with this free 14-lecture full course: 3D modeling, sculpting, materials, UVs, lighting, rendering, Geometry Nodes, rigging.
+
+## 🧩 Related SECourses apps and posts
+
+- **[TRELLIS 2 App: Image to 3D Mesh & Texture With UniRig Auto Rigging](https://www.patreon.com/posts/147686623)**: Microsoft TRELLIS 2 premium app generates top quality 3D models with mesh and texture from images, with libraries precompiled for RTX 1000 to 5000 series GPUs. ([guide](https://furkangozukara.com/apps/trellis-2-app-image-to-3d-mesh-texture-with-unirig-auto-rigging/))
+- **[Hi3DGen Image to 3D Mesh Generator App: 1-Click Windows & Cloud](https://www.patreon.com/posts/130766890)**: Hi3DGen turns a single image into a detailed, UV-unwrapped 3D mesh on your own PC; on an RTX 5090 our dwarf example became a 344,622-face mesh in 1 minute. ([guide](https://furkangozukara.com/apps/hi3dgen-image-to-3d-mesh-generator-app-1-click-windows-cloud/))
+- **[TripoSR Premium Gradio App: Fast Image to 3D With 1-Click Installers](https://www.patreon.com/posts/141896910)**: TripoSR premium app makes fast feedforward 3D reconstruction from a single image, significantly improved over the official VAST-AI-Research repo app. ([guide](https://furkangozukara.com/apps/triposr-premium-gradio-app-fast-image-to-3d-with-1-click-installers/))
+- **[SAM 3D Objects Gradio App: 1-Click Image to 3D for Windows & Cloud](https://www.patreon.com/posts/144931360)**: Meta SAM 3D Objects Gradio app reconstructs full 3D shape, texture and layout from one image; a 30 MP image takes under 1 minute on RTX 5090. ([guide](https://furkangozukara.com/apps/sam-3d-objects-gradio-app-1-click-image-to-3d-for-windows-cloud/))
+
+## ❓ Questions and answers
+
+**Where is the TRELLIS 1-click installer?**
+
+It is attached to the [TRELLIS post on Patreon](https://www.patreon.com/posts/117470976), with files for Windows, Linux and cloud GPUs.
+
+**Can TRELLIS run on a GPU with 6 GB or 8 GB of VRAM?**
+
+Yes. The 6 GB preset makes the Gaussian splat and the turntable video. The GLB mesh starts with the 8 GB preset, whose measured peak is about 7.6 to 8.1 GB.
+
+**Do several photos of an object give a better 3D model?**
+
+They help with sides that one photo does not show. The mode takes 2 to 4 views and is experimental. A single clean picture often gives the sharper result.
+
+**What is the difference between TRELLIS and TRELLIS 2?**
+
+TRELLIS needs less VRAM and also writes Gaussian splats. The [TRELLIS 2 app](https://www.patreon.com/posts/147686623) uses Microsoft's newer model, needs more memory and adds rigging.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+<!-- SECOURSES:END -->
+
 # This repo is made for SECourses Premium App download and use from here : https://www.patreon.com/SECourses/posts/trellis-1-click-117470976
 
 ## App download and installer here : https://www.patreon.com/SECourses/posts/trellis-1-click-117470976
